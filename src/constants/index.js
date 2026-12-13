@@ -237,10 +237,12 @@ const WORK_LOCATION = {
   icon: "/icons/work.svg",
   kind: "folder",
   children: [
-    // ▶ Project 1 - TestPilot
+
+
+    // ▶ Project 1- Madadly
     {
-      id: 5,
-      name: "TestPilot - AI Testing Automation",
+      id: 6,
+      name: "Madadly - AI Customer Support",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-10 left-5",
@@ -248,56 +250,67 @@ const WORK_LOCATION = {
       children: [
         {
           id: 1,
-          name: "TestPilot Project.txt",
+          name: "Madadly Project.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 left-10",
           description: [
-            "TestPilot is an AI-powered software testing platform designed to simplify and automate the software testing process.",
-            "It allows users to connect their GitHub repositories, analyze application code, and generate relevant test cases and Playwright test scripts using AI.",
-            "The platform integrates Playwright and Browserbase to support automated browser testing, while providing a centralized workspace to manage testing workflows and results.",
-            "It's built with Next.js and TypeScript, with Clerk handling authentication, Neon PostgreSQL for database management, Drizzle ORM for database interactions, and Google Gemini powering AI-driven test generation.",
+            "Madadly is a multi-tenant AI-powered customer support platform that enables businesses to create and deploy their own AI assistants using business-specific information and knowledge.",
+            "It integrates Google Gemini API to generate contextual customer support responses based on each business's configured information and support knowledge.",
+            "The platform features a business dashboard for managing settings and knowledge, along with an embeddable JavaScript chatbot widget that allows businesses to integrate AI-powered support into their websites.",
+            "It's built with Next.js, TypeScript, and Tailwind CSS, with Scalekit handling authentication, MongoDB and Mongoose managing business data, and Google Gemini powering AI-driven conversations."
           ],
         },
         {
           id: 4,
-          name: "testpilot.vercel",
+          name: "madadly.vercel",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://test-pilot1.vercel.app",
-          position: "top-52 right-99",
+          href: "https://madadly-website.vercel.app",
+          position: "top-52 right-[24rem]",
         },
         {
           id: 8,
-          name: "testpilot.png",
-          icon: "/images/test-pilot.png",
+          name: "madadly-hero.png",
+          icon: "/images/madadly-hero.png",
           kind: "file",
           fileType: "img",
-          position: "top-52 right-60",
-          imageUrl: "/images/test-pilot.png",
+          position: "top-12 right-19",
+          imageUrl: "/images/madadly-hero.png",
         },
         {
           id: 9,
-          name: "testpilot1.png",
-          icon: "/images/test-pilot1.png",
+          name: "madadly.png",
+          icon: "/images/madadly.png",
+          kind: "file",
+          fileType: "img",
+          position: "top-52 right-60",
+          imageUrl: "/images/madadly.png",
+        },
+        {
+          id: 10,
+          name: "madadly1.png",
+          icon: "/images/madadly1.png",
           kind: "file",
           fileType: "img",
           position: "top-52 right-20",
-          imageUrl: "/images/test-pilot1.png",
+          imageUrl: "/images/madadly1.png",
         },
       ],
     },
 
+
+
     // ▶ Project 2 - CodeCanvas
     {
-      id: 6,
+      id: 10,
       name: "CodeCanvas - AI Application Builder",
       icon: "/images/folder.png",
       kind: "folder",
-      position: "top-52 left-5",
-      windowPosition: "top-[28vh] left-5",
+      position: "top-52 left-3",
+      windowPosition: "top-[30vh] left-5",
       children: [
         {
           id: 1,
@@ -341,7 +354,7 @@ const WORK_LOCATION = {
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-10 left-48",
-      windowPosition: "top-[50vh] left-5",
+      windowPosition: "top-[57vh] left-5",
       children: [
         {
           id: 1,
@@ -455,8 +468,8 @@ const WORK_LOCATION = {
       name: "TaskForge - Project Management Platform",
       icon: "/images/folder.png",
       kind: "folder",
-      position: "top-52 right-18",
-      windowPosition: "top-[28vh] left-53",
+      position: "top-52 right-10",
+      windowPosition: "top-[30vh] left-53",
       children: [
         {
           id: 1,
@@ -510,6 +523,59 @@ const WORK_LOCATION = {
         },
       ],
     },
+
+    // ▶ Project 6 - TestPilot
+    {
+      id: 5,
+      name: "TestPilot - AI Testing Automation",
+      icon: "/images/folder.png",
+      kind: "folder",
+      position: "top-59 left-45",
+      windowPosition: "top-[57vh] left-53",
+      children: [
+        {
+          id: 1,
+          name: "TestPilot Project.txt",
+          icon: "/images/txt.png",
+          kind: "file",
+          fileType: "txt",
+          position: "top-5 left-10",
+          description: [
+            "TestPilot is an AI-powered software testing platform designed to simplify and automate the software testing process.",
+            "It allows users to connect their GitHub repositories, analyze application code, and generate relevant test cases and Playwright test scripts using AI.",
+            "The platform integrates Playwright and Browserbase to support automated browser testing, while providing a centralized workspace to manage testing workflows and results.",
+            "It's built with Next.js and TypeScript, with Clerk handling authentication, Neon PostgreSQL for database management, Drizzle ORM for database interactions, and Google Gemini powering AI-driven test generation.",
+          ],
+        },
+        {
+          id: 4,
+          name: "testpilot.vercel",
+          icon: "/images/safari.png",
+          kind: "file",
+          fileType: "url",
+          href: "https://test-pilot1.vercel.app",
+          position: "top-52 right-99",
+        },
+        {
+          id: 8,
+          name: "testpilot.png",
+          icon: "/images/test-pilot.png",
+          kind: "file",
+          fileType: "img",
+          position: "top-52 right-60",
+          imageUrl: "/images/test-pilot.png",
+        },
+        {
+          id: 9,
+          name: "testpilot1.png",
+          icon: "/images/test-pilot1.png",
+          kind: "file",
+          fileType: "img",
+          position: "top-52 right-20",
+          imageUrl: "/images/test-pilot1.png",
+        },
+      ],
+    },
   ],
 };
 
@@ -549,6 +615,15 @@ const ABOUT_LOCATION = {
       imageUrl: "/images/fyp-book.jpeg",
     },
     {
+      id: 3,
+      name: "fullstackopen-certificate.png",
+      icon: "/images/image.png",
+      kind: "file",
+      fileType: "img",
+      position: "top-12 right-10",
+      imageUrl: "/images/fullstackopen-certificate.png",
+    },
+    {
       id: 4,
       name: "about-me.txt",
       icon: "/images/txt.png",
@@ -558,10 +633,10 @@ const ABOUT_LOCATION = {
       subtitle: "Meet the Developer Behind the Code",
       image: "/images/abd1.png",
       description: [
-          "Hey! I’m Abdullah 👋, a Full Stack Developer who enjoys turning ideas into real-world web applications.",
-           "I work with React, Next.js, TypeScript, Node.js, Express.js, MongoDB, and PostgreSQL to build modern, scalable, and user-friendly applications.",
-           "I enjoy solving problems, exploring new technologies, and using modern development tools to build products that are simple, useful, and well-structured.",
-           "When I’m away from the code, I’m usually working on a new project, learning something new, or thinking about what to build next.",
+        "Hey! I’m Abdullah 👋, a Full Stack Developer who enjoys turning ideas into real-world web applications.",
+        "I work with React, Next.js, TypeScript, Node.js, Express.js, MongoDB, and PostgreSQL to build modern, scalable, and user-friendly applications.",
+        "I enjoy solving problems, exploring new technologies, and using modern development tools to build products that are simple, useful, and well-structured.",
+        "When I’m away from the code, I’m usually working on a new project, learning something new, or thinking about what to build next.",
       ],
     },
   ],
